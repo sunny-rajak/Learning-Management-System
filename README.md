@@ -114,16 +114,18 @@ To run this project on your local machine, follow these steps:
 
 3.  **Setup the Frontend:**
     Open a new terminal.
-    `bash
-cd client
-npm install
-`
+
+    ```bash
+    cd client
+    npm install
+    ```
 
     Create a `.env` file in the `client` directory and add the following:
     `   VITE_API_BASE_URL=http://localhost:5000/api`
     Start the frontend development server:
-    `bash
-npm run dev
-`
+
+    ```bash
+    npm run dev
+    ```
 
     The application should now be running, with the frontend at `http://localhost:5173` (or another port) and the backend at `http://localhost:5000`.

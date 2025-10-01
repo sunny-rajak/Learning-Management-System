@@ -1,0 +1,65 @@
+:root {
+    --primary-gradient: linear-gradient(90deg, #6a11cb, #2575fc);
+    --secondary-gradient: linear-gradient(135deg, #ff7e5f, #feb47b);
+    --danger-gradient: linear-gradient(90deg, #ff416c, #ff4b2b);
+
+    --primary-color: #2575fc;
+    --secondary-color: #ff7e5f;
+    --light-bg: #f0f4f8;
+    --dark-text: #333;
+    --light-text: #fff;
+    --border-color: #ddd;
+
+    --border-radius: 8px;
+    --card-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    --card-hover-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--light-bg);
+    color: var(--dark-text);
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-color);
+}
+
+.page-container {
+    padding: 20px 40px;
+    min-height: 80vh;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.btn {
+    padding: 8px 14px;
+    border: none;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: opacity 0.3s;
+}
+.btn:hover {
+    opacity: 0.85;
+}
+
+.btn-primary {
+    background: var(--primary-gradient);
+    color: var(--light-text);
+}
+
+.btn-danger {
+    background: var(--danger-gradient);
+    color: var(--light-text);
+}

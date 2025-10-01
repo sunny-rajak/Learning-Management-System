@@ -14,7 +14,7 @@ dotenv.config();
 const app = express();
 
 const corsOptions = {
-    origin: "https://learning-management-system-virid-five.vercel.app/",
+    origin: "https://learning-management-system-virid-five.vercel.app",
     optionsSuccessStatus: 200,
 };
 app.use(cors(corsOptions));

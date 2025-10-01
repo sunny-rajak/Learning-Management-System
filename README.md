@@ -42,6 +42,14 @@ A comprehensive, full-stack Learning Management System built with the MERN (Mong
 
 ---
 
+## ER Diagram
+
+The following diagram illustrates the database schema and the relationships between the User, Course, Module, and Enrollment entities.
+
+![LMS ER Diagram](er-diagram.png)
+
+---
+
 ## Architecture Overview
 
 ### Client-Server Model

@@ -13,7 +13,11 @@ import { requireAuth, requireRole } from "./middlewares/authMiddleware.js";
 dotenv.config();
 const app = express();
 
-app.use(cors());
+const corsOptions = {
+    origin: "https://learning-management-system-virid-five.vercel.app/",
+    optionsSuccessStatus: 200,
+};
+app.use(cors(corsOptions));
 app.use(express.json());
 
 app.use("/api/auth", authRoutes);

@@ -4,6 +4,7 @@
     padding: 18px 22px;
     box-shadow: var(--card-shadow);
     transition: transform 0.3s, box-shadow 0.3s;
+    margin-bottom: 10px;
 }
 
 .module-card:hover {
@@ -13,7 +14,7 @@
 
 .module-card h4 {
     font-size: 1.15rem;
-    margin-bottom: 10px;
+    margin-bottom: 18px;
     color: var(--primary-color);
 }
 

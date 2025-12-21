@@ -28,23 +28,25 @@ export default function StudentDashboard() {
                 <p>You are not enrolled in any courses yet.</p>
             ) : (
                 <div className="card-grid">
-                    {courses.map((enrollment) => (
-                        <Link
-                            to={`/courses/${enrollment.course._id}`}
-                            key={enrollment._id}
-                            className="card"
-                        >
-                            <img
-                                src={enrollment.course.thumbnail}
-                                alt={enrollment.course.title}
-                                className="card-img"
-                            />
-                            <div className="card-body">
-                                <h2>{enrollment.course.title}</h2>
-                                <p>{enrollment.course.description}</p>
-                            </div>
-                        </Link>
-                    ))}
+                    {courses
+                        .filter((enrollment) => enrollment.course)
+                        .map((enrollment) => (
+                            <Link
+                                to={`/courses/${enrollment.course._id}`}
+                                key={enrollment._id}
+                                className="card"
+                            >
+                                <img
+                                    src={enrollment.course.thumbnail}
+                                    alt={enrollment.course.title}
+                                    className="card-img"
+                                />
+                                <div className="card-body">
+                                    <h2>{enrollment.course.title}</h2>
+                                    <p>{enrollment.course.description}</p>
+                                </div>
+                            </Link>
+                        ))}
                 </div>
             )}
         </div>

@@ -13,10 +13,22 @@ import { requireAuth, requireRole } from "./middlewares/authMiddleware.js";
 dotenv.config();
 const app = express();
 
+const allowedOrigins = [
+    "https://learning-management-system-virid-five.vercel.app",
+    "http://localhost:5173",
+];
+
 const corsOptions = {
-    origin: "https://learning-management-system-virid-five.vercel.app",
+    origin: function (origin, callback) {
+        if (allowedOrigins.indexOf(origin) !== -1 || !origin) {
+            callback(null, true);
+        } else {
+            callback(new Error("Not allowed by CORS"));
+        }
+    },
     optionsSuccessStatus: 200,
 };
+
 app.use(cors(corsOptions));
 app.use(express.json());
 
